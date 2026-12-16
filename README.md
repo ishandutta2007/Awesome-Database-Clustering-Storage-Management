@@ -5,7 +5,7 @@
 <p align="left">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Database-Clustering-Storage-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Database-Clustering-Storage-Management?style=flat-square&color=gold" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Database-Clustering-Storage-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Database-Clustering-Storage-Management?style=flat-square&color=gold" alt="GitHub_Stars"/></a>
   <a href="https://makeapullrequest.com"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -56,7 +56,7 @@ The global **Database Clustering & Software-Defined Storage (SDS)** market is es
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub star count (descending).*
+*Sorted by GitHub Stars_Count (descending).*
 
 - **[Grafana](https://github.com/grafana/grafana)** [![GitHub Repo stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
   Open-source observability and visualization platform for monitoring NVMe disk queue depth, IOPS, fsync latency, and Ceph/Longhorn replication health.
@@ -158,7 +158,7 @@ The global **Database Clustering & Software-Defined Storage (SDS)** market is es
 
 ## 🤝 How to Contribute
 
-Contributions are welcome! Please open a Pull Request to add or update entries. Keep descriptions factual, include official links, and ensure open-source projects include their GitHub star badge.
+Contributions are welcome! Please open a Pull Request to add or update entries. Keep descriptions factual, include official links, and ensure open-source projects include their GitHub Stars_Badge.
 
 ---
 
