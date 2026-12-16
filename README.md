@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Oracle Grid Infrastructure (RAC & Automatic Storage Management)](https://oracle.com)**  
-
-  Enterprise active-active database clustering and volume management platform delivering shared-disk storage striping, mirroring, clusterware fencing, and zero-downtime node scaling.
-
-
-
-- **[Pure Storage FlashArray & Portworx Enterprise](https://portworx.com)**  
-
-  Enterprise all-flash NVMe storage and Kubernetes-native stateful storage platform providing container-granular volumes, synchronous DR, automated capacity expansion, and database-aware snapshots.
-
-
-
-- **[NetApp ONTAP & Cloud Volumes ONTAP](https://netapp.com)**  
-
-  Enterprise hybrid-cloud data management and storage operating system offering high-availability block/file protocols (NVMe/TCP, iSCSI, NFS), FlexClone instant database clones, and SnapMirror replication.
-
-
-
-- **[VMware vSAN (Broadcom)](https://vmware.com)**  
-
-  Enterprise hyperconverged software-defined storage platform pooling server-attached NVMe/SSD drives into resilient, policy-driven shared storage for virtualized database clusters.
-
-
-
-- **[Nutanix Cloud Infrastructure (AOS & Nutanix Database Service)](https://nutanix.com)**  
-
-  Distributed hyperconverged storage and database management platform offering web-scale block storage, zero-byte database cloning, and automated multi-cluster provisioning.
-
-
-
-- **[AWS EBS Multi-Attach & Amazon FSx for NetApp ONTAP](https://amazon.com)**  
-
-  Managed cloud block and enterprise file storage services delivering sub-millisecond NVMe IOPS, multi-node cluster attachment, and automated point-in-time volume snapshots.
-
-
-
-- **[Google Cloud Hyperdisk & Persistent Disk](https://google.com)**  
-
-  Dynamically tunable cloud block storage enabling live IOPS/throughput scaling, multi-writer attachment for clustered databases, and regional synchronous replication.
-
-
-
-- **[CockroachDB Cloud](https://cockroachlabs.com)**  
-
-  Managed distributed SQL platform combining Raft consensus clustering with Pebble LSM storage engines for automatic range replication and multi-region survivability.
-
-
-
-- **[TiDB Cloud (PingCAP)](https://pingcap.com)**  
-
-  Cloud-native distributed HTAP database uniting stateless SQL compute with a distributed transactional key-value storage engine (`TiKV`) and columnar flash storage (`TiFlash`).
-
-
-
-- **[IBM Storage Ceph](https://ibm.com)**  
-
-  Enterprise supported distribution of open-source Ceph delivering unified block (RBD), file (CephFS), and S3 object storage for high-throughput database and cloud workloads.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[AWS EBS Multi-Attach & Amazon FSx for NetApp ONTAP](https://amazon.com)** | Managed cloud block and enterprise file storage services delivering sub-millisecond NVMe IOPS, multi-node cluster attachment, and automated point-in-time volume snapshots. | EBS `gp3` from $0.08/GB-mo; FSx for ONTAP SSD from $0.14/GB-mo (Single-AZ) | 12-month Free Tier: 30 GB of EBS (`gp3`/`gp2` or Magnetic), 2M I/Os, and 1 GB snapshot storage/mo | $716.9B annual revenue (Amazon, FY2025) |
+| **[Google Cloud Hyperdisk & Persistent Disk](https://google.com)** | Dynamically tunable cloud block storage enabling live IOPS/throughput scaling, multi-writer attachment for clustered databases, and regional synchronous replication. | Hyperdisk Balanced from $0.08/GB-mo; Hyperdisk Throughput from $0.005/GB-mo | Always Free: 30 GB-months of Standard Persistent Disk (`pd-standard`) in select US regions (`us-west1`, `us-central1`, `us-east1`) | $402.84B annual revenue (Alphabet, FY2025) |
+| **[VMware vSAN (Broadcom)](https://vmware.com)** | Enterprise hyperconverged software-defined storage platform pooling server-attached NVMe/SSD drives into resilient, policy-driven shared storage for virtualized database clusters. | Bundled via VMware vSphere Foundation (VVF) from ~$135/core/yr (includes 0.25 TiB/core; 16-core/CPU min) | 60-day standard evaluation (up to 90-day enterprise PoC trial via Broadcom Support) | $106.53B annual revenue (Broadcom, FY2026) |
+| **[IBM Storage Ceph](https://ibm.com)** | Enterprise supported distribution of open-source Ceph delivering unified block (RBD), file (CephFS), and S3 object storage for high-throughput database and cloud workloads. | Licensed per raw TiB (Pro & Premium editions via monthly/annual/perpetual subscription); IBM Cloud Object Storage from fractional GB-mo | 60-day free trial for IBM Storage Ceph Pro; IBM Cloud Lite plans + $200 credit for 30 days on Pay-As-You-Go | $67.5B annual revenue (IBM, FY2025) |
+| **[Oracle Grid Infrastructure (RAC & Automatic Storage Management)](https://oracle.com)** | Enterprise active-active database clustering and volume management platform delivering shared-disk storage striping, mirroring, clusterware fencing, and zero-downtime node scaling. | On-prem Database Enterprise Edition $47,500/processor + RAC $23,000/processor; OCI Base Database billed hourly per OCPU | Always Free: 2 Autonomous Databases (20 GB storage, 1 OCPU each) + $300 in cloud credits for 30 days | $67.4B annual revenue (Oracle, FY2026) |
+| **[NetApp ONTAP & Cloud Volumes ONTAP](https://netapp.com)** | Enterprise hybrid-cloud data management and storage operating system offering high-availability block/file protocols (NVMe/TCP, iSCSI, NFS), FlexClone instant database clones, and SnapMirror replication. | Cloud Volumes ONTAP Essentials from $0.062/TiB/hr (AWS Marketplace PAYGO) | Free forever Freemium tier up to 500 GiB provisioned capacity/system (no support); 30-day unlimited-capacity PAYGO trial | $6.93B annual revenue (NetApp, FY2026) |
+| **[Pure Storage FlashArray & Portworx Enterprise](https://portworx.com)** | Enterprise all-flash NVMe storage and Kubernetes-native stateful storage platform providing container-granular volumes, synchronous DR, automated capacity expansion, and database-aware snapshots. | Portworx Enterprise PAYGO from $0.33/node-hour | Free forever Portworx Essentials: up to 5 nodes, 500 volumes, ~5 TB capacity; 30-day Enterprise trial (up to 1,000 nodes) | $3.66B annual revenue (Pure Storage, FY2026) |
+| **[Nutanix Cloud Infrastructure (AOS & Nutanix Database Service)](https://nutanix.com)** | Distributed hyperconverged storage and database management platform offering web-scale block storage, zero-byte database cloning, and automated multi-cluster provisioning. | NCI Pro on NC2 from ~$0.104/core/hr (or ~$1,000+/core multi-year); NDB from ~$2,400+/unit | Free forever Nutanix Community Edition (CE) for self-hosted labs; 30-day free trial for NC2 cloud clusters | $2.85B annual revenue (Nutanix, FY2026) |
+| **[CockroachDB Cloud](https://cockroachlabs.com)** | Managed distributed SQL platform combining Raft consensus clustering with Pebble LSM storage engines for automatic range replication and multi-region survivability. | Standard Plan from $0.092/vCPU-hr (~$203/mo for 2 vCPU / 100 GB); Advanced from $0.162/vCPU-hr | Free forever Basic Plan: 50M Request Units (RUs) and 10 GiB storage/mo + $400 trial credit for new orgs | $5B valuation (Cockroach Labs, Series F) |
+| **[TiDB Cloud (PingCAP)](https://pingcap.com)** | Cloud-native distributed HTAP database uniting stateless SQL compute with a distributed transactional key-value storage engine (`TiKV`) and columnar flash storage (`TiFlash`). | Essential from $400/mo; Dedicated from $0.44/node-hr; Starter overages from $0.10/M RUs | Free forever Starter (Serverless): 25 GiB row storage, 25 GiB columnar storage, and 250M RUs/mo (up to 5 instances) | $3B valuation (PingCAP, Series D) |
 
 
 
